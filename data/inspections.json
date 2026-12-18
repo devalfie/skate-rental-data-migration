@@ -1,0 +1,1922 @@
+[
+  {
+    "_id": {
+      "$oid": "f491750b45ecef4a697c837f"
+    },
+    "skateId": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Red Tear"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-16T15:22:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T15:22:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6964bf1f4f8bf2cc5f4cfb93"
+    },
+    "skateId": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-15T00:23:39.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-15T00:23:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "93e2e97e43aefdb6fa60a627"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "Damage to Blade"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-15T12:51:32.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-15T12:51:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f9fe792d291e70e0b7fd7166"
+    },
+    "skateId": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-06T13:48:49.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T13:48:49.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9d4234e48a398b6112a72201"
+    },
+    "skateId": {
+      "$oid": "b4dc4d9622fe314351ce38ab"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-12T16:51:39.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T16:51:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9570136141cf5e4b6b0fdebc"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Broken Laces"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-18T10:18:08.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T10:18:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "504b451f0fba193bc4c5d3be"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Hook Missing"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-13T01:42:11.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-13T01:42:11.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4f5d282d487a0ec53039c5a7"
+    },
+    "skateId": {
+      "$oid": "9e19847901c073c7c95e61e8"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-07T23:40:20.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T23:40:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9c84f4ce13275340896c780f"
+    },
+    "skateId": {
+      "$oid": "59bebbceec33f93c66bb8061"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-03T08:23:01.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-03T08:23:01.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "528b33ccce91c5a62e31f594"
+    },
+    "skateId": {
+      "$oid": "9c31bb8f2e718f1e4e1aeaac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-25T01:57:27.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-25T01:57:27.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3c6e39846a300d6d019d423a"
+    },
+    "skateId": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Broken Laces"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-09T09:28:56.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T09:28:56.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ae6bfffb87abdcd76e1e277a"
+    },
+    "skateId": {
+      "$oid": "6edc124bcaedab9519632b77"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-07T08:20:14.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T08:20:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8f7e6763f480b93cbaa6ce44"
+    },
+    "skateId": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-08T12:16:28.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T12:16:28.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b34e41c3deda070a3f2030e6"
+    },
+    "skateId": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-31T08:54:55.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-31T08:54:55.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "915dd3a6eb596086da54fbd2"
+    },
+    "skateId": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-10T01:49:10.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T01:49:10.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0eccdfcf8d1823ecfda9adc4"
+    },
+    "skateId": {
+      "$oid": "e8b61a10d3595394ae94778b"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-24T12:49:36.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-24T12:49:36.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "34361b4bcaa441cd818fff6a"
+    },
+    "skateId": {
+      "$oid": "8bce452f50435e9603317c68"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-23T22:38:57.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-23T22:38:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d26493f5a60c73f34d262edf"
+    },
+    "skateId": {
+      "$oid": "7244243ac414b764a2f15e6a"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-31T17:00:30.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-31T17:00:30.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ea846c2b949eea7d862add22"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-17T07:50:05.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-17T07:50:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e575b2dd375d3bb7fcf017ce"
+    },
+    "skateId": {
+      "$oid": "92298793eb710997a0cc207f"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-07T20:40:43.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T20:40:43.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4a18220b6b3485809c310d3d"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "Blunt Blade"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-02T15:20:31.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-02T15:20:31.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "600ab56ee37fd8908a2b3c43"
+    },
+    "skateId": {
+      "$oid": "4432e7577f4c543194b134b7"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-07T18:16:29.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T18:16:29.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4c45482825033de4a209fcae"
+    },
+    "skateId": {
+      "$oid": "feadb85d7b04562e5293a14f"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-26T10:08:26.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-26T10:08:26.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1cf5071175b9bd4925aa6c18"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-08T06:34:58.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T06:34:58.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4abee8eecfa9e4e702c53251"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-05T01:11:06.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T01:11:06.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d2a77e559ab7275c9f2d6e1b"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-11T07:46:33.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T07:46:33.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e83b3b5e41b5a90c2f7e966e"
+    },
+    "skateId": {
+      "$oid": "feadb85d7b04562e5293a14f"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Amber Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-29T10:50:42.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-29T10:50:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6717a70edcfd9cbf57675d5a"
+    },
+    "skateId": {
+      "$oid": "07dbcd65ac3044e89b1f67a2"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-02T04:06:44.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-02T04:06:44.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "991b9a1293a3c35776ab1062"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-08T03:20:06.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T03:20:06.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ac0022c0ded047b78dcd2931"
+    },
+    "skateId": {
+      "$oid": "38050d17865b35abe76a5584"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-21T10:13:30.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T10:13:30.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e56685b06707b48f399ec25a"
+    },
+    "skateId": {
+      "$oid": "21d7d9ada8c0c78b68faef56"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Hook Missing"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-23T06:43:34.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T06:43:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f71ce36b757a6224217b3d9f"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-22T23:57:15.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T23:57:15.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f3b8c50f729f2cb10a1a4563"
+    },
+    "skateId": {
+      "$oid": "783d93edf3f49de97148992f"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-28T01:12:25.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-28T01:12:25.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5ed65af20841f263bfdb3c09"
+    },
+    "skateId": {
+      "$oid": "72e85865cfc8cd71598f2553"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-01T11:46:26.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-01T11:46:26.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "01675cb9676b15763bfc51d6"
+    },
+    "skateId": {
+      "$oid": "8106491f052d9051b23a2400"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-15T11:57:27.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-15T11:57:27.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7f952de7772826035411a2b3"
+    },
+    "skateId": {
+      "$oid": "09f8b5856c2585c18fb4a637"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-05T17:41:14.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T17:41:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "100d3cf396774dcf8857ed9c"
+    },
+    "skateId": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-14T10:12:06.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T10:12:06.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bb987c7300c687c2e909f678"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-18T08:45:03.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T08:45:03.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3a4efd7ff2b307df64426f9b"
+    },
+    "skateId": {
+      "$oid": "09f8b5856c2585c18fb4a637"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-01T04:53:17.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-01T04:53:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "935c2ec1c7d3ed4cd6d653ce"
+    },
+    "skateId": {
+      "$oid": "2c4e365fd09183448d138cd2"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-08-25T18:12:32.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-25T18:12:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bba8e58815565e570df2afbf"
+    },
+    "skateId": {
+      "$oid": "c6d1b9ea74a60de733ba546f"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-02T13:11:08.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-02T13:11:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5f49330c3dfef2b69e773912"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-08-31T19:56:43.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-31T19:56:43.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a499fae61e93d68b24701012"
+    },
+    "skateId": {
+      "$oid": "7244243ac414b764a2f15e6a"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-12T03:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T03:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3b6aeb4cda13329747eba4e2"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-14T12:06:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T12:06:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ef1081249c50da91c125138f"
+    },
+    "skateId": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-16T18:09:07.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T18:09:07.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "481a856957ffbb0bd17a4bda"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-27T08:03:38.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-27T08:03:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "402d5c89b2531deb510ec981"
+    },
+    "skateId": {
+      "$oid": "a02a6ba5116a43f00f72ef23"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Damage to Blade"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-14T03:01:34.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T03:01:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "19a9fbbb36a41e01a451f65d"
+    },
+    "skateId": {
+      "$oid": "108cf6ad521b2fbceb3cf870"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-25T01:27:35.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-25T01:27:35.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5b5da5fa576c358eb3ea0f54"
+    },
+    "skateId": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Amber Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-23T11:37:29.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T11:37:29.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d429521a4347ba576e93b02a"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-08T13:32:08.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T13:32:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "804314a13b47c329e8af2f95"
+    },
+    "skateId": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-12T11:53:45.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T11:53:45.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "caa9bbf9853e500cbbe1a750"
+    },
+    "skateId": {
+      "$oid": "7cc1e5bb15e2412c7c0559c4"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Red Tear"
+    ],
+    "rightBootStatus": [
+      "Green Tear"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-22T07:29:07.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T07:29:07.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "931c4e23f40d78a1d7c09c7f"
+    },
+    "skateId": {
+      "$oid": "e35b6b068e5b45473a7cc6aa"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Boot Missing"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-16T13:48:33.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T13:48:33.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8d1a2264aa13eae56ce68913"
+    },
+    "skateId": {
+      "$oid": "09f8b5856c2585c18fb4a637"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "Broken Laces"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-06T14:05:02.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T14:05:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f67f0b1267f159ab86f041b9"
+    },
+    "skateId": {
+      "$oid": "18e50ba9526808c4f3db7671"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-24T03:00:55.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-24T03:00:55.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2afd39b0d70ab991d4251afd"
+    },
+    "skateId": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Broken Laces"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-19T03:50:40.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-19T03:50:40.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "97b28c37220327aac7386a63"
+    },
+    "skateId": {
+      "$oid": "28719e6469c03258ded6a058"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-17T09:16:08.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-17T09:16:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "710c6cbb285c216b618f0c8d"
+    },
+    "skateId": {
+      "$oid": "28719e6469c03258ded6a058"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-07T02:13:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T02:13:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "14aa8c0082c2f424f93e1255"
+    },
+    "skateId": {
+      "$oid": "7244243ac414b764a2f15e6a"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Amber Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-22T18:28:23.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T18:28:23.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1fed1f399cd1a3e4736ded39"
+    },
+    "skateId": {
+      "$oid": "68081ef052000f70c97f0734"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Hook Missing"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-24T23:26:28.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-24T23:26:28.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c73e618775d0851d5eb6fb5f"
+    },
+    "skateId": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "Blunt Blade"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-11T18:55:21.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T18:55:21.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c229986c31962b9e32d0d78e"
+    },
+    "skateId": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-05T04:03:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T04:03:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b8913f22eabd71d031034556"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "Hook Missing"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-05T11:16:49.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T11:16:49.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fd893d30f6f7cd0c84352a51"
+    },
+    "skateId": {
+      "$oid": "7cc1e5bb15e2412c7c0559c4"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-22T05:43:18.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T05:43:18.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "412e704b29d38ed43adb3eca"
+    },
+    "skateId": {
+      "$oid": "600b880c66ef430305d97a8a"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-23T09:02:17.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T09:02:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c9554feccd9b530d9a05567c"
+    },
+    "skateId": {
+      "$oid": "28719e6469c03258ded6a058"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-22T19:34:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T19:34:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f3dcf46380bac9251f2d56fd"
+    },
+    "skateId": {
+      "$oid": "18e50ba9526808c4f3db7671"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "leftBootStatus": [
+      "Amber Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-19T00:51:31.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-19T00:51:31.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fc1e3061ea3e5cfb7e7f5a4a"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "Amber Tear"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-13T15:48:58.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-13T15:48:58.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8ffccfc66cddcc9fcb747ecd"
+    },
+    "skateId": {
+      "$oid": "1cd3a1559868c5360ee25252"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-11T21:51:48.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T21:51:48.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aad6a7b2edbd04fda5d0ff59"
+    },
+    "skateId": {
+      "$oid": "600b880c66ef430305d97a8a"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Superficial Wear & Tear"
+    ],
+    "rightBootStatus": [
+      "Broken Laces"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-29T23:14:51.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-29T23:14:51.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8c5e3c268320b9522d2ec5b6"
+    },
+    "skateId": {
+      "$oid": "600b880c66ef430305d97a8a"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-26T04:32:51.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-26T04:32:51.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "707c7dec6c2aeddcaf207470"
+    },
+    "skateId": {
+      "$oid": "c260f2a2629376e916ac1491"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-18T23:20:18.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T23:20:18.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "091c6a0dff1f15282cfb9a4b"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "Blunt Blade"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-05T03:19:13.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T03:19:13.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5db20e652ad17521ee595793"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-06T08:38:10.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T08:38:10.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "225be37ddf01ba605483ca4e"
+    },
+    "skateId": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Damage to Blade"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-08-28T07:15:42.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-28T07:15:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "25a5bcabba56de36d0e0efe1"
+    },
+    "skateId": {
+      "$oid": "783d93edf3f49de97148992f"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "leftBootStatus": [
+      "Broken Laces"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Laces replaced",
+    "createdAt": {
+      "$date": "2026-09-06T00:37:37.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T00:37:37.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6c2705abf5b4053ade1fab37"
+    },
+    "skateId": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "leftBootStatus": [
+      "Green Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-13T23:35:40.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-13T23:35:40.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1181ac876e81d5e36e472e2b"
+    },
+    "skateId": {
+      "$oid": "e76efbde2b5d3e681c437c0f"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "leftBootStatus": [
+      "Amber Tear"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-09-07T17:27:33.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T17:27:33.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b22920673a9c2377251ce2df"
+    },
+    "skateId": {
+      "$oid": "2c5358347459e5eb5abd9f87"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "",
+    "createdAt": {
+      "$date": "2026-08-26T18:45:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-26T18:45:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f0433f7966c00668ebacf28f"
+    },
+    "skateId": {
+      "$oid": "80ed485052b7ad7e7871b012"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "leftBootStatus": [
+      "OK"
+    ],
+    "rightBootStatus": [
+      "OK"
+    ],
+    "maintenanceNotes": "Re-sharpen next cycle",
+    "createdAt": {
+      "$date": "2026-09-08T10:36:04.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T10:36:04.000Z"
+    }
+  }
+]

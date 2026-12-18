@@ -1,0 +1,162 @@
+[
+  {
+    "_id": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "username": "Sam Example",
+    "email": "sam.example@example.com",
+    "password": "$2b$05$wyVOUfIsjPTt2xDf5J3BZ34zH2K.GZKX09HQTBj42hSRT9.qz/JPS",
+    "type": "Administrator",
+    "lastLoginAt": {
+      "$date": "2026-08-29T02:21:56.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$BsrcPMDHF6qFG0ZJ61u6gSYGC991EerFgVACaaL7fYpNW9QOjuLX8",
+    "createdAt": {
+      "$date": "2025-04-13T22:42:15.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-23T12:05:24.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "username": "Alex Demo",
+    "email": "alex.demo@example.com",
+    "password": "$2b$05$tuh8KZjHBvMRezm6cI1CWmT4iHYH9k2yBAftwqFXADuEhYY02o94P",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-09-09T21:09:18.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$Y2Q9wkJKIhTJKnsrJgq9kRWUlOGr1suqeA5XAagbhRK7wXMPN7unD",
+    "createdAt": {
+      "$date": "2025-07-21T23:46:46.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-11T12:39:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "username": "Jordan Fictional",
+    "email": "jordan.fictional@example.com",
+    "password": "$2b$05$wPPbLwypAoiIQ7RzqjbrEqu8L1JP9GqOWuQa.E.R375z.8o1vmwOJ",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-09-07T19:51:43.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$tkAFaw9HAcltIqTg5I2StczI.ZQ9gjyJtVQm5ssiy.O2P8wXX4IUb",
+    "createdAt": {
+      "$date": "2025-02-16T22:44:59.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-02T21:22:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "username": "Casey Sample",
+    "email": "casey.sample@example.com",
+    "password": "$2b$05$DLfXfFtWouGv6U2zlZoSwYAZyjVQir1u1CjOo.JhsDzbTRvR7628Q",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-09-05T22:11:17.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$nwv7UaJqvPAXE4vcoh2rbnDrOfSIagvoDMktKTRJgrAlU//6QvwMq",
+    "createdAt": {
+      "$date": "2025-09-21T15:57:56.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-07-29T05:05:36.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "username": "Riley Testerton",
+    "email": "riley.testerton@example.com",
+    "password": "$2b$05$vl/3lq83HygMnDnGHGYr3FJ1u/zNIjJ.Ui0QdQcY8lrIwDldljPFI",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-09-23T06:03:14.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$oxIDVjuTcagLT0qWkm0BB1ko9nk/BB2T9OC8Mf5VhfTNklPm8.b.P",
+    "createdAt": {
+      "$date": "2026-01-28T17:34:03.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-07-26T17:54:25.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "username": "Morgan Testerton",
+    "email": "morgan.testerton@example.com",
+    "password": "$2b$05$sfcHCgZZ9NIjubzk3bc.WHU2vj9pTDpp3ucplmhEyHFnUHYs3uX3L",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-09-11T19:04:27.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$3kHKZLJDZZZA.pdWkrxq7cTOThCQw49D8Oc72mPEskensPEq4UkOL",
+    "createdAt": {
+      "$date": "2025-05-17T03:42:09.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T22:58:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "username": "Taylor Example",
+    "email": "taylor.example@example.com",
+    "password": "$2b$05$3jZlJi0fSOQv8fRbqh48MK/lVab6lDgQWk97EeaHj8bM8yOChouZ2",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-08-24T07:02:05.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$CC8tCNE30gJn/s./oSuZoivInJ6Iyq3CltV0t2Qi/ORNVZGJ1oS44",
+    "createdAt": {
+      "$date": "2024-08-30T04:11:02.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-07-24T22:24:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "username": "Jamie Testerton",
+    "email": "jamie.testerton@example.com",
+    "password": "$2b$05$gnhMO/OAu5gevjOgg03JFMhwjD2g/YB8fRB/CdEV/ABeTHBwk2MYq",
+    "type": "Staff",
+    "lastLoginAt": {
+      "$date": "2026-08-29T01:10:30.000Z"
+    },
+    "deletedAt": null,
+    "pin": "$2b$05$YSxWAOKNu23tVMlAcNHsV3n7UCwH8t3p6Mvu6OQzBDygx0BRLKwWy",
+    "createdAt": {
+      "$date": "2024-10-05T04:15:03.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-01T07:51:30.000Z"
+    }
+  }
+]

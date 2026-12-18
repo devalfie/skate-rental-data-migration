@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+migration-output/
+migration-report.json
+validation-report.json

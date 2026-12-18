@@ -1,0 +1,1649 @@
+[
+  {
+    "_id": {
+      "$oid": "600b880c66ef430305d97a8a"
+    },
+    "skateId": "10.1",
+    "pairNumber": "1",
+    "size": "10",
+    "type": "Rental",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 4,
+    "lastInspectedAt": {
+      "$date": "2026-09-20T01:46:04.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-15T12:45:24.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-06-05T03:53:12.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T13:10:51.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "07dbcd65ac3044e89b1f67a2"
+    },
+    "skateId": "J10.2",
+    "pairNumber": "2",
+    "size": "J10",
+    "type": "Rental",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 24,
+    "lastInspectedAt": {
+      "$date": "2026-09-20T12:18:41.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-20T10:01:15.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-10-20T02:52:05.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T21:55:37.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2c4e365fd09183448d138cd2"
+    },
+    "skateId": "J12.3",
+    "pairNumber": "3",
+    "size": "J12",
+    "type": "Rental",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-20T02:47:17.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-11T19:35:32.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-11-17T05:17:58.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T10:02:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "skateId": "1.4",
+    "pairNumber": "4",
+    "size": "1",
+    "type": "Rental",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 10,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T06:07:37.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-28T15:16:33.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-04-28T10:31:12.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T01:09:43.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "38050d17865b35abe76a5584"
+    },
+    "skateId": "J10.5",
+    "pairNumber": "5",
+    "size": "J10",
+    "type": "Figure",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 11,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T21:26:16.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-02T17:49:37.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-11-20T17:10:58.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T01:13:16.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a02a6ba5116a43f00f72ef23"
+    },
+    "skateId": "9.6",
+    "pairNumber": "6",
+    "size": "9",
+    "type": "Figure",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 5,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T01:18:55.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-08T01:36:47.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-07-17T15:05:44.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T01:15:09.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "65389cf45bbcd513412b346d"
+    },
+    "skateId": "1.7",
+    "pairNumber": "7",
+    "size": "1",
+    "type": "Rental",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 23,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T13:39:31.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-25T15:18:57.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-03-16T02:33:45.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T04:45:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e8b61a10d3595394ae94778b"
+    },
+    "skateId": "J10.8",
+    "pairNumber": "8",
+    "size": "J10",
+    "type": "Figure",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 24,
+    "lastInspectedAt": {
+      "$date": "2026-09-06T12:18:31.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-10T07:18:04.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-04-27T02:53:19.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T02:46:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68081ef052000f70c97f0734"
+    },
+    "skateId": "J10.9",
+    "pairNumber": "9",
+    "size": "J10",
+    "type": "Figure",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 14,
+    "lastInspectedAt": {
+      "$date": "2026-09-07T13:29:28.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-22T02:26:38.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-09-21T03:31:11.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-20T05:52:21.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "skateId": "7.10",
+    "pairNumber": "10",
+    "size": "7",
+    "type": "Figure",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 25,
+    "lastInspectedAt": {
+      "$date": "2026-09-18T19:04:18.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-17T23:43:24.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-10-14T04:03:28.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T22:50:11.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "298be3027d8181dd914706d5"
+    },
+    "skateId": "J13.11",
+    "pairNumber": "11",
+    "size": "J13",
+    "type": "Figure",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 1,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T02:36:32.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-15T04:59:36.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-10-24T18:27:47.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T01:53:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "938147faa24db6c820a9f0bb"
+    },
+    "skateId": "11.12",
+    "pairNumber": "12",
+    "size": "11",
+    "type": "Rental",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 23,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T11:22:51.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-25T11:21:56.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-01-16T05:28:28.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T12:02:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "skateId": "7.13",
+    "pairNumber": "13",
+    "size": "7",
+    "type": "Figure",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 23,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T09:54:55.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-14T21:51:00.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-12-29T22:00:38.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T23:58:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "skateId": "7.14",
+    "pairNumber": "14",
+    "size": "7",
+    "type": "Rental",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 23,
+    "lastInspectedAt": {
+      "$date": "2026-09-12T12:39:40.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-07T15:04:40.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-07-04T15:48:15.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T14:24:49.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1cd3a1559868c5360ee25252"
+    },
+    "skateId": "10.15",
+    "pairNumber": "15",
+    "size": "10",
+    "type": "Hockey",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 3,
+    "lastInspectedAt": {
+      "$date": "2026-09-21T07:04:53.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-07T12:00:18.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-04-01T17:31:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-15T12:44:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "108cf6ad521b2fbceb3cf870"
+    },
+    "skateId": "11.16",
+    "pairNumber": "16",
+    "size": "11",
+    "type": "Figure",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 11,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T10:45:37.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-08T02:53:36.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-11-11T06:28:55.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-13T06:33:19.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c6d1b9ea74a60de733ba546f"
+    },
+    "skateId": "J12.17",
+    "pairNumber": "17",
+    "size": "J12",
+    "type": "Rental",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 13,
+    "lastInspectedAt": {
+      "$date": "2026-09-22T04:42:09.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-21T07:21:13.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-09-26T11:53:26.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T09:35:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "28719e6469c03258ded6a058"
+    },
+    "skateId": "11.18",
+    "pairNumber": "18",
+    "size": "11",
+    "type": "Hockey",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 2,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T06:00:11.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-06T14:53:02.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-02-23T19:05:47.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T10:37:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "92298793eb710997a0cc207f"
+    },
+    "skateId": "J9.19",
+    "pairNumber": "19",
+    "size": "J9",
+    "type": "Figure",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 13,
+    "lastInspectedAt": {
+      "$date": "2026-09-04T11:43:44.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-25T22:01:06.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-08-07T07:56:17.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-17T22:51:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bbc441776c4236779115fdc4"
+    },
+    "skateId": "11.20",
+    "pairNumber": "20",
+    "size": "11",
+    "type": "Hockey",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 25,
+    "lastInspectedAt": {
+      "$date": "2026-09-03T17:03:14.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-25T01:00:32.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-01-20T15:08:11.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T10:43:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9c31bb8f2e718f1e4e1aeaac"
+    },
+    "skateId": "J10.21",
+    "pairNumber": "21",
+    "size": "J10",
+    "type": "Hockey",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 19,
+    "lastInspectedAt": {
+      "$date": "2026-09-18T14:57:37.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-13T06:17:31.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-12-17T19:27:36.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T05:18:22.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "skateId": "10.22",
+    "pairNumber": "22",
+    "size": "10",
+    "type": "Rental",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 20,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T22:00:50.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-03T12:48:15.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-11-09T22:45:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T12:44:27.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "skateId": "J8.23",
+    "pairNumber": "23",
+    "size": "J8",
+    "type": "Hockey",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 12,
+    "lastInspectedAt": {
+      "$date": "2026-09-21T03:39:14.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-31T04:04:55.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-02-21T09:27:42.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T07:59:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "skateId": "J12.24",
+    "pairNumber": "24",
+    "size": "J12",
+    "type": "Figure",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 3,
+    "lastInspectedAt": {
+      "$date": "2026-09-09T21:54:07.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-03T06:29:42.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-05-01T14:29:06.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T05:57:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "09f8b5856c2585c18fb4a637"
+    },
+    "skateId": "3.25",
+    "pairNumber": "25",
+    "size": "3",
+    "type": "Hockey",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 13,
+    "lastInspectedAt": {
+      "$date": "2026-09-05T06:33:51.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-24T01:54:44.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-06-08T22:29:36.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-02T18:22:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aa37f14b7773e8aa10bd48de"
+    },
+    "skateId": "12.26",
+    "pairNumber": "26",
+    "size": "12",
+    "type": "Rental",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 20,
+    "lastInspectedAt": {
+      "$date": "2026-09-15T15:19:46.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-20T18:37:29.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-08-11T12:36:31.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T08:42:36.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dadfbf107c68e2bb61dfe084"
+    },
+    "skateId": "J11.27",
+    "pairNumber": "27",
+    "size": "J11",
+    "type": "Hockey",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 21,
+    "lastInspectedAt": {
+      "$date": "2026-09-12T20:51:54.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-11T11:16:44.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-09-12T10:08:25.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-03T00:02:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "skateId": "9.28",
+    "pairNumber": "28",
+    "size": "9",
+    "type": "Figure",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 20,
+    "lastInspectedAt": {
+      "$date": "2026-09-09T23:13:16.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-05T21:18:50.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-12-15T14:41:06.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T22:42:52.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "62ce774e3a03097d935550d7"
+    },
+    "skateId": "5.29",
+    "pairNumber": "29",
+    "size": "5",
+    "type": "Hockey",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 9,
+    "lastInspectedAt": {
+      "$date": "2026-09-11T23:42:19.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-30T13:49:05.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-12-05T14:27:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T19:47:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bf37fd4cf45153a767cb41f3"
+    },
+    "skateId": "J13.30",
+    "pairNumber": "30",
+    "size": "J13",
+    "type": "Rental",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 5,
+    "lastInspectedAt": {
+      "$date": "2026-09-15T03:31:00.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-26T20:57:30.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-09-28T09:12:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T23:34:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b4dc4d9622fe314351ce38ab"
+    },
+    "skateId": "J11.31",
+    "pairNumber": "31",
+    "size": "J11",
+    "type": "Hockey",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 15,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T06:21:44.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-04T05:07:15.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-10-27T10:40:45.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T02:37:48.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "skateId": "J13.32",
+    "pairNumber": "32",
+    "size": "J13",
+    "type": "Figure",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 4,
+    "lastInspectedAt": {
+      "$date": "2026-09-06T02:30:48.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-29T19:52:12.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-08-17T23:50:16.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T05:13:21.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "80fa746df722d883e2659092"
+    },
+    "skateId": "6.33",
+    "pairNumber": "33",
+    "size": "6",
+    "type": "Rental",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 25,
+    "lastInspectedAt": {
+      "$date": "2026-09-15T09:23:35.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-13T04:36:12.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-03-11T18:03:10.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-05T16:53:30.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2c5358347459e5eb5abd9f87"
+    },
+    "skateId": "8.34",
+    "pairNumber": "34",
+    "size": "8",
+    "type": "Figure",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 22,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T13:40:45.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-25T10:03:35.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-02-17T18:32:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T09:17:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "72e85865cfc8cd71598f2553"
+    },
+    "skateId": "J8.35",
+    "pairNumber": "35",
+    "size": "J8",
+    "type": "Rental",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 23,
+    "lastInspectedAt": {
+      "$date": "2026-09-08T10:00:09.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-09T22:46:11.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-08-14T08:01:57.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T21:25:15.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7244243ac414b764a2f15e6a"
+    },
+    "skateId": "7.36",
+    "pairNumber": "36",
+    "size": "7",
+    "type": "Hockey",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 14,
+    "lastInspectedAt": {
+      "$date": "2026-09-12T11:23:17.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-23T16:14:00.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-01-06T00:44:55.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-20T21:53:25.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8933290f793150f619ef4477"
+    },
+    "skateId": "11.37",
+    "pairNumber": "37",
+    "size": "11",
+    "type": "Figure",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 15,
+    "lastInspectedAt": {
+      "$date": "2026-09-09T22:38:26.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-01T12:40:13.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-05-18T04:21:07.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T01:16:19.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e35b6b068e5b45473a7cc6aa"
+    },
+    "skateId": "J9.38",
+    "pairNumber": "38",
+    "size": "J9",
+    "type": "Rental",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 25,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T07:38:42.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-25T13:32:52.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-12-04T06:28:25.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T12:36:43.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "18e50ba9526808c4f3db7671"
+    },
+    "skateId": "11.39",
+    "pairNumber": "39",
+    "size": "11",
+    "type": "Rental",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 15,
+    "lastInspectedAt": {
+      "$date": "2026-09-18T03:23:09.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-30T18:06:06.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-10-18T09:18:53.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T05:08:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c260f2a2629376e916ac1491"
+    },
+    "skateId": "J11.40",
+    "pairNumber": "40",
+    "size": "J11",
+    "type": "Figure",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-22T18:29:22.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-29T09:19:20.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-03-22T05:42:46.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-07T20:23:29.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "624b907f8ab8786f5503c7e4"
+    },
+    "skateId": "9.41",
+    "pairNumber": "41",
+    "size": "9",
+    "type": "Rental",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 11,
+    "lastInspectedAt": {
+      "$date": "2026-09-18T13:22:21.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-03T01:34:20.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-08-22T18:45:29.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T08:05:10.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "319078efdb70f99b96f26291"
+    },
+    "skateId": "12.42",
+    "pairNumber": "42",
+    "size": "12",
+    "type": "Hockey",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 20,
+    "lastInspectedAt": {
+      "$date": "2026-09-23T00:32:39.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-04T22:36:16.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-04-08T05:34:04.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T04:41:25.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8bce452f50435e9603317c68"
+    },
+    "skateId": "3.43",
+    "pairNumber": "43",
+    "size": "3",
+    "type": "Figure",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 25,
+    "lastInspectedAt": {
+      "$date": "2026-09-13T02:58:26.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-10T13:20:28.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-11-06T12:12:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T10:32:44.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "80ed485052b7ad7e7871b012"
+    },
+    "skateId": "J10.44",
+    "pairNumber": "44",
+    "size": "J10",
+    "type": "Rental",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 1,
+    "lastInspectedAt": {
+      "$date": "2026-09-04T09:31:33.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-06T01:19:41.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-05-30T07:28:27.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T22:49:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e76efbde2b5d3e681c437c0f"
+    },
+    "skateId": "10.45",
+    "pairNumber": "45",
+    "size": "10",
+    "type": "Rental",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 5,
+    "lastInspectedAt": {
+      "$date": "2026-09-03T15:10:52.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-27T03:02:12.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-03-24T12:23:50.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-20T11:37:59.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "feadb85d7b04562e5293a14f"
+    },
+    "skateId": "J8.46",
+    "pairNumber": "46",
+    "size": "J8",
+    "type": "Hockey",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 24,
+    "lastInspectedAt": {
+      "$date": "2026-09-18T15:23:42.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-18T10:52:17.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-08-21T05:08:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T17:33:58.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "skateId": "11.47",
+    "pairNumber": "47",
+    "size": "11",
+    "type": "Figure",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 7,
+    "lastInspectedAt": {
+      "$date": "2026-09-13T00:36:01.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-02T20:02:54.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-05-05T21:20:19.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T12:34:19.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9521acc672a41562dd1dafbe"
+    },
+    "skateId": "5.48",
+    "pairNumber": "48",
+    "size": "5",
+    "type": "Hockey",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T04:14:37.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-30T20:52:58.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-11-29T15:04:47.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T17:55:40.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "783d93edf3f49de97148992f"
+    },
+    "skateId": "J10.49",
+    "pairNumber": "49",
+    "size": "J10",
+    "type": "Hockey",
+    "usesSinceLastInspection": 6,
+    "usesSinceLastGrinding": 0,
+    "lastInspectedAt": {
+      "$date": "2026-09-13T19:29:32.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-04T21:55:54.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-09-15T04:58:20.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T04:41:03.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "skateId": "J9.50",
+    "pairNumber": "50",
+    "size": "J9",
+    "type": "Rental",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 17,
+    "lastInspectedAt": {
+      "$date": "2026-09-09T05:13:20.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-16T15:25:26.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-04-09T20:22:50.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T16:33:36.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "skateId": "J11.51",
+    "pairNumber": "51",
+    "size": "J11",
+    "type": "Rental",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-15T15:38:04.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-06-24T20:33:16.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-06-28T09:09:02.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T19:05:03.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6edc124bcaedab9519632b77"
+    },
+    "skateId": "5.52",
+    "pairNumber": "52",
+    "size": "5",
+    "type": "Rental",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 10,
+    "lastInspectedAt": {
+      "$date": "2026-09-08T05:12:50.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-29T15:19:30.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-09-06T09:29:07.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T20:59:13.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4432e7577f4c543194b134b7"
+    },
+    "skateId": "2.53",
+    "pairNumber": "53",
+    "size": "2",
+    "type": "Rental",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 4,
+    "lastInspectedAt": {
+      "$date": "2026-09-05T17:24:38.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-09T21:45:55.000Z"
+    },
+    "location": "Guest",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-05-08T09:10:41.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T18:06:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "skateId": "J9.54",
+    "pairNumber": "54",
+    "size": "J9",
+    "type": "Rental",
+    "usesSinceLastInspection": 1,
+    "usesSinceLastGrinding": 20,
+    "lastInspectedAt": {
+      "$date": "2026-09-03T01:28:48.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-01T19:08:46.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-10-16T03:12:17.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T09:57:33.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "skateId": "11.55",
+    "pairNumber": "55",
+    "size": "11",
+    "type": "Figure",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 7,
+    "lastInspectedAt": {
+      "$date": "2026-09-19T23:24:53.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-07T05:35:44.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-05-05T05:39:54.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T15:19:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "984852cca28e9989e2e9305a"
+    },
+    "skateId": "3.56",
+    "pairNumber": "56",
+    "size": "3",
+    "type": "Hockey",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 0,
+    "lastInspectedAt": {
+      "$date": "2026-09-19T00:26:19.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-13T04:17:03.000Z"
+    },
+    "location": "Maintenance",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-12-25T07:37:15.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-19T13:58:33.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4463d3cdd99a9b6fc6e0549d"
+    },
+    "skateId": "8.57",
+    "pairNumber": "57",
+    "size": "8",
+    "type": "Figure",
+    "usesSinceLastInspection": 3,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-03T11:45:31.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-28T09:00:01.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2026-01-01T13:43:43.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-06T02:51:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "59bebbceec33f93c66bb8061"
+    },
+    "skateId": "J11.58",
+    "pairNumber": "58",
+    "size": "J11",
+    "type": "Rental",
+    "usesSinceLastInspection": 5,
+    "usesSinceLastGrinding": 11,
+    "lastInspectedAt": {
+      "$date": "2026-09-05T01:20:00.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-04T22:23:04.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-04-19T10:19:26.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T21:46:21.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8106491f052d9051b23a2400"
+    },
+    "skateId": "J11.59",
+    "pairNumber": "59",
+    "size": "J11",
+    "type": "Rental",
+    "usesSinceLastInspection": 2,
+    "usesSinceLastGrinding": 15,
+    "lastInspectedAt": {
+      "$date": "2026-09-14T06:15:04.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-08-07T21:39:29.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2024-07-21T22:30:56.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T14:07:24.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7cc1e5bb15e2412c7c0559c4"
+    },
+    "skateId": "7.60",
+    "pairNumber": "60",
+    "size": "7",
+    "type": "Figure",
+    "usesSinceLastInspection": 0,
+    "usesSinceLastGrinding": 8,
+    "lastInspectedAt": {
+      "$date": "2026-09-09T21:35:06.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-07-12T19:20:09.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-09-12T02:31:28.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T12:34:10.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "21d7d9ada8c0c78b68faef56"
+    },
+    "skateId": "J10.5",
+    "pairNumber": "5",
+    "size": "J10",
+    "type": "Figure",
+    "usesSinceLastInspection": 4,
+    "usesSinceLastGrinding": 11,
+    "lastInspectedAt": {
+      "$date": "2026-09-10T21:26:16.000Z"
+    },
+    "lastGrindedAt": {
+      "$date": "2026-09-02T17:49:37.000Z"
+    },
+    "location": "Storage",
+    "deletedAt": null,
+    "inUse": true,
+    "disposalDate": null,
+    "createdAt": {
+      "$date": "2025-11-20T17:10:58.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T16:02:16.000Z"
+    }
+  }
+]

@@ -1,0 +1,1922 @@
+[
+  {
+    "_id": {
+      "$oid": "dce3b19fad5af7aaa4efa27f"
+    },
+    "skateId": {
+      "$oid": "9c31bb8f2e718f1e4e1aeaac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-17T20:18:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ef1736e11b513805f4c6a464"
+    },
+    "skateId": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T09:32:22.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "85fe5aded3f4a1cd1daf2442"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T07:56:11.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "92075ffb4cd5a628da1165e2"
+    },
+    "skateId": {
+      "$oid": "7cc1e5bb15e2412c7c0559c4"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-23T10:32:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8415a13c1b1039a1ebcaf797"
+    },
+    "skateId": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-21T02:22:15.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d6287d1ba117200f53e074e2"
+    },
+    "skateId": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T09:31:52.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "426744bff1bfe999146db78d"
+    },
+    "skateId": {
+      "$oid": "aa37f14b7773e8aa10bd48de"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T00:57:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6645aa29613272aab0738054"
+    },
+    "skateId": {
+      "$oid": "108cf6ad521b2fbceb3cf870"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T02:47:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d6882e070977777570eb7970"
+    },
+    "skateId": {
+      "$oid": "108cf6ad521b2fbceb3cf870"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T10:24:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "015856e524a5c74dc31d140a"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T19:11:28.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "df113d9a27bf3e5f63b2742b"
+    },
+    "skateId": {
+      "$oid": "6edc124bcaedab9519632b77"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T18:30:30.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "abdf4b04ab613dc29edcacba"
+    },
+    "skateId": {
+      "$oid": "4463d3cdd99a9b6fc6e0549d"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T22:56:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1358bc8df3bae491724a2836"
+    },
+    "skateId": {
+      "$oid": "1cd3a1559868c5360ee25252"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T18:10:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c68190f644e53217e4929551"
+    },
+    "skateId": {
+      "$oid": "aa37f14b7773e8aa10bd48de"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T06:22:10.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3501766e4d38bf046b84acfe"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T09:12:12.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8aadfcf3645947fb7a712e8e"
+    },
+    "skateId": {
+      "$oid": "80fa746df722d883e2659092"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T17:27:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8381745fb5fd1512da215996"
+    },
+    "skateId": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-21T12:43:22.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9f0be4256dafc07b4b547d28"
+    },
+    "skateId": {
+      "$oid": "624b907f8ab8786f5503c7e4"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T13:17:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4482a010ffe093a2a77865d"
+    },
+    "skateId": {
+      "$oid": "dadfbf107c68e2bb61dfe084"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T14:24:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "941348e0a375b1c7b005c277"
+    },
+    "skateId": {
+      "$oid": "65389cf45bbcd513412b346d"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T05:26:13.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ff647e5a4712f70126b5c1a5"
+    },
+    "skateId": {
+      "$oid": "938147faa24db6c820a9f0bb"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T17:45:25.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "71b0921ff9341b8ca78bafc5"
+    },
+    "skateId": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T11:04:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2347ecba4a49ca30defa4d0e"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T06:18:29.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7b26f41608af85494b61c2b7"
+    },
+    "skateId": {
+      "$oid": "18e50ba9526808c4f3db7671"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T21:56:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f9ee66904de9a9dabab93352"
+    },
+    "skateId": {
+      "$oid": "aa37f14b7773e8aa10bd48de"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-19T09:34:31.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "28c61d888e31186b3992a918"
+    },
+    "skateId": {
+      "$oid": "62ce774e3a03097d935550d7"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T11:25:55.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a5143a72d9650a38528acec1"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T10:56:46.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0719464c6fe04cc2e30ec175"
+    },
+    "skateId": {
+      "$oid": "21d7d9ada8c0c78b68faef56"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T09:17:37.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4750b966bdeeb07d93769a95"
+    },
+    "skateId": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T14:33:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f1c8e9ac54a21bb3c7e4f94f"
+    },
+    "skateId": {
+      "$oid": "92298793eb710997a0cc207f"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T16:15:22.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "79f0aa9f18c733e9051daac3"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-08T22:56:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e182640a8b4a70b68f562fa0"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T12:42:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c33cac5afcb88be06b238ae9"
+    },
+    "skateId": {
+      "$oid": "e8b61a10d3595394ae94778b"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T08:48:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c9874a39037961e53b042d06"
+    },
+    "skateId": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T13:57:03.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "91e4c687037f11a0ca335f3f"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Storage",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-22T22:22:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2b8a80541d3006293dfe43e6"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T23:16:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b9fb0f6261a435e9b7b62e94"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T14:27:04.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8c6c4e1744c80648c1524844"
+    },
+    "skateId": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T17:05:18.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9cd95eb96d3d2b39f21723ef"
+    },
+    "skateId": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T23:33:04.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a90aaf8ae83b7a475227a42d"
+    },
+    "skateId": {
+      "$oid": "68081ef052000f70c97f0734"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T17:34:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aff417a567dc93fa3142c3ce"
+    },
+    "skateId": {
+      "$oid": "9c31bb8f2e718f1e4e1aeaac"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T22:24:15.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "97a18b2ecb0b73d5e4d68b63"
+    },
+    "skateId": {
+      "$oid": "62ce774e3a03097d935550d7"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T10:44:32.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f50cc76a965ba97813842689"
+    },
+    "skateId": {
+      "$oid": "07dbcd65ac3044e89b1f67a2"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T02:50:19.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "25d7358bb549f2168155bba2"
+    },
+    "skateId": {
+      "$oid": "c260f2a2629376e916ac1491"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T20:38:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02f135b217053f23c722d809"
+    },
+    "skateId": {
+      "$oid": "108cf6ad521b2fbceb3cf870"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T00:03:01.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f423c41776cb5225262a3a43"
+    },
+    "skateId": {
+      "$oid": "4432e7577f4c543194b134b7"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T22:56:26.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3620d1ffb56bd3673ada8c1d"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-08T22:51:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a5dd62151f5bad30c6d662bc"
+    },
+    "skateId": {
+      "$oid": "feadb85d7b04562e5293a14f"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T18:06:23.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0fb5532abc1cc2ce505bbadd"
+    },
+    "skateId": {
+      "$oid": "a02a6ba5116a43f00f72ef23"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T21:16:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "655e101e42c14cf54bfe9c57"
+    },
+    "skateId": {
+      "$oid": "62ce774e3a03097d935550d7"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T00:03:19.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "af460b0fc041b32c5e5a5ab4"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T08:19:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "44c1ce0e8ff2d1d43e0c2fef"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T11:37:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9a2f4ede8ef977690d706481"
+    },
+    "skateId": {
+      "$oid": "21d7d9ada8c0c78b68faef56"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-18T01:48:59.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cd76237fd640e1c52e36eacf"
+    },
+    "skateId": {
+      "$oid": "c1c64a8de8e9dce6e009fdbf"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T08:23:59.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ae8a2b4aadf54d6d8791a826"
+    },
+    "skateId": {
+      "$oid": "2c4e365fd09183448d138cd2"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T08:48:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a252810faf2a980bcc1a9621"
+    },
+    "skateId": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T23:50:46.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0e486fc7e0c864007c1fb03d"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T02:26:42.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7a8a9bed151398f38d52bd2f"
+    },
+    "skateId": {
+      "$oid": "319078efdb70f99b96f26291"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T21:56:09.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c2c2880d26b489718fdd47d9"
+    },
+    "skateId": {
+      "$oid": "80fa746df722d883e2659092"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T04:21:49.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "32a4098206dafce75a5f455b"
+    },
+    "skateId": {
+      "$oid": "6edc124bcaedab9519632b77"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T15:17:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "acbde5be507f71a00115b901"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T11:19:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "03385d97b7b98f3666cef38d"
+    },
+    "skateId": {
+      "$oid": "a02a6ba5116a43f00f72ef23"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T11:51:59.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f24685de2deb803b4a548c3f"
+    },
+    "skateId": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-18T22:28:08.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d050c0fe2568f369b1d8c4d4"
+    },
+    "skateId": {
+      "$oid": "28719e6469c03258ded6a058"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T09:41:35.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e4d8b01878141e8f861e429d"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T13:01:27.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "acc9bb53cf6e1134eaa3170c"
+    },
+    "skateId": {
+      "$oid": "8106491f052d9051b23a2400"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T23:30:01.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "92d45fce9acfa9e6c334e8c6"
+    },
+    "skateId": {
+      "$oid": "09f8b5856c2585c18fb4a637"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T08:32:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3262ddc77984fb0d8f56083b"
+    },
+    "skateId": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T21:56:17.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1d4f4570fc477f48137c2941"
+    },
+    "skateId": {
+      "$oid": "298be3027d8181dd914706d5"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T07:02:29.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1f902fdf346725a80e2fb12f"
+    },
+    "skateId": {
+      "$oid": "2c5358347459e5eb5abd9f87"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T03:50:59.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "98c09dc7d5a763b348b1cf0c"
+    },
+    "skateId": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T14:20:52.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5fb67f11b09fbe636ff58bc4"
+    },
+    "skateId": {
+      "$oid": "72e85865cfc8cd71598f2553"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T16:53:09.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "056bb7279197ba6cd8a66d21"
+    },
+    "skateId": {
+      "$oid": "bbc441776c4236779115fdc4"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-21T10:28:18.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "127d7c6e9866d750d8630fbb"
+    },
+    "skateId": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-21T14:16:26.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9ba3e0337d7bacbc073cdf64"
+    },
+    "skateId": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T22:55:12.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2be19c753bc0dc27285537cd"
+    },
+    "skateId": {
+      "$oid": "2c5358347459e5eb5abd9f87"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T19:02:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "af2d0b691a270200bc19af1c"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T17:44:55.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "77f17bdb62e6b422d31bd67d"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-21T04:17:44.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7df1b6ed0af37233def38e17"
+    },
+    "skateId": {
+      "$oid": "83f8db3dd5d6c3d9dbe272f9"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T09:33:40.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ba6f75d5eaa7ade985688697"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-23T12:09:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b00e7c9b7ed9c8e08f81bcd6"
+    },
+    "skateId": {
+      "$oid": "80fa746df722d883e2659092"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T19:00:54.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c1137ad580fc7978be381689"
+    },
+    "skateId": {
+      "$oid": "321fb3d25009b2421413fb20"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T09:06:13.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aadfa43228daf3bc5ceb5f44"
+    },
+    "skateId": {
+      "$oid": "18e50ba9526808c4f3db7671"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T04:18:28.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8f758825cfed4142468f6039"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-23T08:55:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bec112be239643d31ba06931"
+    },
+    "skateId": {
+      "$oid": "19620a640307454775352ab0"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T02:25:48.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e9e7d3c50b353c6abcd3e2d2"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T12:27:18.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9c713e8a868b55ba98963913"
+    },
+    "skateId": {
+      "$oid": "9c31bb8f2e718f1e4e1aeaac"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T10:15:11.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "850e0a6cdae7f669d8c88ee5"
+    },
+    "skateId": {
+      "$oid": "4463d3cdd99a9b6fc6e0549d"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T20:24:14.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "afedb9a655e60a4cccf7fbfa"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T13:55:43.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7bee7d90800bd74368f12253"
+    },
+    "skateId": {
+      "$oid": "80fa746df722d883e2659092"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-23T00:49:57.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5c30b68b3daccdc9967942c3"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T07:20:49.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d9678eb59759ba5c972032de"
+    },
+    "skateId": {
+      "$oid": "68081ef052000f70c97f0734"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T17:22:27.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a5ee624f2462ae1a0f6ef87f"
+    },
+    "skateId": {
+      "$oid": "8933290f793150f619ef4477"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T02:01:07.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9344ddceb984a173dfe5d617"
+    },
+    "skateId": {
+      "$oid": "d45626f5fb2356ec66552517"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-20T17:36:31.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bdd2deaab82e86f334dbad9b"
+    },
+    "skateId": {
+      "$oid": "07dbcd65ac3044e89b1f67a2"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T23:50:45.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f0bf358d7546bafd9dfb20f2"
+    },
+    "skateId": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T09:49:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bbe641429d8126dea0ea1618"
+    },
+    "skateId": {
+      "$oid": "9521acc672a41562dd1dafbe"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T05:20:28.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1fcd34349791f0dc8f9703aa"
+    },
+    "skateId": {
+      "$oid": "6edc124bcaedab9519632b77"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T09:27:05.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c7c9a7a22244d3d335cc57ab"
+    },
+    "skateId": {
+      "$oid": "92298793eb710997a0cc207f"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-15T04:54:04.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5569349bf94e6003ddcd4d7b"
+    },
+    "skateId": {
+      "$oid": "7de07e172bdc4d0593133f0a"
+    },
+    "userId": {
+      "$oid": "36106879223c6fa701cf983d"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T21:55:30.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f10ad90e3d517c170c96d74a"
+    },
+    "skateId": {
+      "$oid": "38050d17865b35abe76a5584"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": true,
+    "createdAt": {
+      "$date": "2026-09-10T12:01:41.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1e45d3dacb4ba2f533ce6241"
+    },
+    "skateId": {
+      "$oid": "c6d1b9ea74a60de733ba546f"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T11:41:01.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "08618e34e485f0888031c813"
+    },
+    "skateId": {
+      "$oid": "1008f04a00237161e29e1f60"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-12T00:56:34.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "12ae947da0eb282e0d5e194b"
+    },
+    "skateId": {
+      "$oid": "38050d17865b35abe76a5584"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T08:33:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "63950b630f3b27ca6b82c799"
+    },
+    "skateId": {
+      "$oid": "72e85865cfc8cd71598f2553"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T18:55:51.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4d6771ca546a3761ba424e56"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T07:57:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "598a5cd8f365b765383b02a6"
+    },
+    "skateId": {
+      "$oid": "12b2cba6e1acb2e9f85e9071"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-18T03:47:16.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b3dd2beb69659bd890b61c9c"
+    },
+    "skateId": {
+      "$oid": "f7e994f8f5eb7ee27efb31fd"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-22T11:11:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "614b3e36134a64a057fa9ca7"
+    },
+    "skateId": {
+      "$oid": "024d0ac2a1a9e095ec273aac"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-23T05:39:16.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2fadc2f5fae39c160a3b4840"
+    },
+    "skateId": {
+      "$oid": "2c5358347459e5eb5abd9f87"
+    },
+    "userId": {
+      "$oid": "d563669edc86dd03297d6301"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-09T21:37:02.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3a8920062821e12a54090437"
+    },
+    "skateId": {
+      "$oid": "d688996a77da556b5ca3debe"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-13T04:51:11.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3238b57b2ef13c6f31249f4a"
+    },
+    "skateId": {
+      "$oid": "600b880c66ef430305d97a8a"
+    },
+    "userId": {
+      "$oid": "fafee969dc7c701410e7565f"
+    },
+    "location": "Maintenance",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-10T23:51:04.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "03e55576e5844960d71a7bab"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-14T09:44:40.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cac024236203116b955526c5"
+    },
+    "skateId": {
+      "$oid": "b4dc4d9622fe314351ce38ab"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T10:34:38.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "88a233ba8dd112ee4f8c1cd4"
+    },
+    "skateId": {
+      "$oid": "37fca9b00f1f98011e013a52"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T14:16:39.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "facca29b99a296ac963f9a93"
+    },
+    "skateId": {
+      "$oid": "1cd3a1559868c5360ee25252"
+    },
+    "userId": {
+      "$oid": "e8ea0553292f7db69a5e18da"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-16T14:09:06.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2a52c1879bbc6c95fb1007ba"
+    },
+    "skateId": {
+      "$oid": "a2b9a23f67028fb6e337cdd0"
+    },
+    "userId": {
+      "$oid": "9fe81aece46c8301e055c085"
+    },
+    "location": "Guest",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-19T13:48:20.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bbe3042e43d2d946aadfddd8"
+    },
+    "skateId": {
+      "$oid": "624b907f8ab8786f5503c7e4"
+    },
+    "userId": {
+      "$oid": "67745f12356a0b8cf178cdfd"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T03:50:03.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "96d861ef76b5f97f215620c2"
+    },
+    "skateId": {
+      "$oid": "e76efbde2b5d3e681c437c0f"
+    },
+    "userId": {
+      "$oid": "ae6f5b60b4fc1c5e858b1912"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-17T19:39:50.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c23161be0545a1f3d9294abf"
+    },
+    "skateId": {
+      "$oid": "31b356cbe40d15f40e65a4be"
+    },
+    "userId": {
+      "$oid": "70c4c34d63061baac4718855"
+    },
+    "location": "Storage",
+    "isSwap": false,
+    "createdAt": {
+      "$date": "2026-09-11T01:34:03.000Z"
+    }
+  }
+]
